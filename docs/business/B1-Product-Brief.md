@@ -9,7 +9,7 @@ reads: []
 project_name: "Ghost Writer"
 tier: "1"
 context: "product"
-version: "0.1"
+version: "0.2"
 status: "Draft"
 created: 2026-12-28
 last_updated: 2026-12-28
@@ -72,14 +72,14 @@ If it stops, nothing is wasted: the good questions move into the existing `creat
 | Tier | **1**. One user, and we are still testing whether it works |
 | Context | product (personal) |
 | Chapters used | B1 only. `AGENTS.md` follows when there is something to build |
-| Sections added above the tier | §5 Scope and §7 Roadmap, because the idea came with milestones. §10 Landscape, because Panomete asked whether it already exists |
+| Sections added above the tier | §5 Scope and §7 Roadmap, because the idea came with milestones. §10 Landscape, because Panomete asked whether it already exists. §13 Concept of operations, because the workflow needed a home |
 | Skipped | Everything else in the kit |
 | Standards profile | none |
 | Move to T2 when | the success metric is met and we decide to build more than one skill |
 
 ## 5. Scope
 
-**The flow:** interview → draft → review → final piece.
+**The flow in short:** interview → draft → review → final piece. The full version is in §13.
 
 | Step | Who | Leaves behind |
 |---|---|---|
@@ -94,6 +94,7 @@ If it stops, nothing is wasted: the good questions move into the existing `creat
 | One kind of piece: the film review | Every kind of writing at once | Games, gear, books, essays |
 | The review guide and template that already exist | A new writing guide | Learning the voice from Panomete's own edits |
 | Panomete's own pieces | Posting anywhere automatically | Other users |
+| Short posts: Facebook, Letterboxd | Long pieces | Blog posts, then online fiction (the long-term goal) |
 
 **Rules for the ghost**
 
@@ -113,6 +114,7 @@ A milestone opens only when the one before it is closed.
 | Next | **M2 · The skill** | The questions that worked are written down as one skill, and it reaches 3 signed reviews |
 | Later | **M3 · Other kinds** | A second kind works by changing only the questions |
 | Later | **M4 · The harness** | Built only if a trigger below is met |
+| Later | **M5 · Online fiction** *(place in the order proposed)* | Gets its own brief first, see §13 |
 
 **Triggers for the harness** *(proposed)*: the skill is in regular use, **and** at least one of these hurts: pieces get lost between steps, the same manual step is repeated every time, or the steps need different models or agents.
 
@@ -139,15 +141,62 @@ A milestone opens only when the one before it is closed.
 | # | Question | Who | Blocks |
 |---|---|---|---|
 | Q1 | What matters more: finished pieces, or becoming a better writer? | Panomete | §1, §2, and how much the ghost may write |
-| Q2 | Who reads the reviews, and where are they published? | Panomete | M1, tone and language |
+| Q2 | Partly answered: short posts on Facebook or Letterboxd. Which one for the first review? *(proposed: Facebook)* | Panomete | M1, tone and length |
 | Q3 | Are the target (3 by 2027-02-28) and the kill criteria right? | Panomete | §2 |
 | Q4 | Which film goes first? | Panomete | M1 |
 | Q5 | When a piece is public, do we say that AI helped? | Panomete | Before the first publication |
 | Q6 | Where does the skill live: this repository, `artificium`, or here with `artificium` loading it? | Panomete, with `main` | M2 |
 | Q7 | Keep the name, if this is ever published as a plugin? | Panomete | Only publishing |
+| Q8 | Check the draft with a score, or with a pass/fail checklist? *(proposed: checklist)* | Panomete | M1, step 5 of §13 |
+
+## 13. Concept of operations
+
+How a piece gets made. This is the full picture; M1 tests only part of it.
+
+### Panomete's workflow, first version (2026-12-28)
+
+1. I say what I experienced: a trip, a film I just watched, a feeling I want to write about.
+2. Depending on that, it loads a writing skill: travel blogger, movie reviewer, daily writing and so on.
+3. Each skill has its own templates and questions. Before the interview it sweeps the internet for the topic, such as reviews and the film's background, and makes extra questions from what it finds.
+4. I answer, and I may ask "what else do you need to ask me?" The extra questions come after the template questions.
+5. A post normally needs a picture, so it finds images for the piece. Perhaps another skill.
+6. It writes a draft from my answers. Then come typos, better wording and fewer repeats. A scorer gives a score, and other skills help to raise it.
+7. When the piece meets its criteria (a film review needs an opinion on story, production and so on) and the score is good enough, I decide. Minor problem: back to step 6. Critical problem: back to step 1.
+
+### Revised flow *(proposed)*
+
+| # | Step | Who | In M1? |
+|---|---|---|---|
+| 1 | Say what happened and where it will be posted | Panomete | Yes |
+| 2 | Load the **pack** for that kind of writing, and look up the facts | Ghost | Facts only |
+| 3 | Interview: template questions first, then questions inspired by other people's reviews. Stops when the "must cover" list is full | Both | Yes |
+| 4 | Draft, from the answers only | Ghost | Yes |
+| 5 | Check against the list, improve the wording, then fix typos. Two rounds at most | Ghost, checking apart from writing | Yes, by hand |
+| 6 | Choose a picture, if the post needs one | Ghost suggests, Panomete picks | No |
+| 7 | Decide | Panomete | Yes |
+
+**A pack** holds what changes between kinds of writing: questions, template and "must cover" list. The flow stays the same, so a new kind means a new pack, not a new tool.
+
+**Step 7 has four ways out:** sign it · fix the wording (step 5) · something is missing, answer one or two more questions (step 3) · wrong angle, start again (step 1).
+
+### What changed, and why *(proposed)*
+
+| Change | Reason |
+|---|---|
+| Other people's reviews are read only after the first answers | Their opinions would leak into ours. They may inspire a question, never a sentence |
+| A pass/fail checklist that quotes the text, instead of a score | An AI score is unreliable, and chasing it can polish the voice away |
+| "Must cover" is set before the interview, not at the end | The same list drives the questions and checks the draft |
+| Wording first, typos last | Rewording creates new typos |
+| The picture comes after the draft | It should fit the text. Own photos for travel; for films, official material with credit, after checking that it may be used |
+| A third way back, "answer more" | Expected to be the most common case |
+
+### Long-term goal: online fiction
+
+It shares the interview, but it is a different product. A review must never invent, and fiction has to. It also needs memory of characters and plot across chapters, which is where a harness would earn its place. It doesn't shape the first version.
 
 ## Document history
 
 | Version | Date | Status | Author | Change |
 |---|---|---|---|---|
 | 0.1 | 2026-12-28 | Draft | product-manager (Manager) | First draft from the idea, with a check of what exists |
+| 0.2 | 2026-12-28 | Draft | product-manager (Manager) | Added the workflow (§13), short posts first, online fiction as the long-term goal, Q8 |
