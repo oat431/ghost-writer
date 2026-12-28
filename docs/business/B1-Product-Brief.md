@@ -9,10 +9,10 @@ reads: []
 project_name: "Ghost Writer"
 tier: "1"
 context: "product"
-version: "0.2"
-status: "Draft"
+version: "1.0"
+status: "Approved"
 created: 2026-12-28
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 tags: [b1, product-brief, ghost-writer]
 ---
 
@@ -20,7 +20,7 @@ tags: [b1, product-brief, ghost-writer]
 
 > **In one line:** it interviews me, writes a draft from my answers, and I review and change it until I would sign it.
 >
-> **How to read this draft:** `[?]` is an open question. *(proposed)* is a suggestion Panomete has not agreed to yet.
+> **Approved by Panomete on 2026-12-29.** Later changes go in the document history.
 
 ## 0. The idea in the original words
 
@@ -34,9 +34,11 @@ tags: [b1, product-brief, ghost-writer]
 
 ## 1. Problem and who has it
 
-- **Problem:** I have things to say about what I watch, play and live through, but few of them become a finished piece. `[?]` This is our reading of the idea, to be confirmed.
+- **Problem:** I experience a lot and want to write about it, but so much is in my head at once that I don't know what to write first. So I mostly keep it to myself, and by the next day it is forgotten. (Panomete, 2026-12-28, reworded. Films are one example, and the topic he talks about most.)
 - **Who has it:** Panomete. One user. Nobody else has been asked, so nobody else is claimed.
-- **Today's workaround:** write alone from a blank page, or don't write.
+- **Today's workaround:** for films, write the review alone in about 30 minutes and post it in a Discord thread. For most other things, nothing: it gets forgotten.
+- **What is not a problem:** time. It may take longer than writing alone.
+- **What matters most:** finished pieces. Becoming a better writer is a welcome by-product.
 - **Why now:** the interview way already worked once, on a private game journal. No deadline. Curiosity and learning are valid reasons here.
 - **If we do nothing:** the existing `artificium` writing skills still work. Little is lost, which is why the first step has to be small.
 
@@ -46,22 +48,26 @@ tags: [b1, product-brief, ghost-writer]
 |---|---|
 | Two long game-session chronicles exist, built from the players' short raw notes (August 2026) | Strong: it happened |
 | They were made by interview | Panomete's account. The original chat was not found |
-| The writing vault holds 34 how-to files (about 26,000 words) and one new finished piece since the examples were added on 23 and 24 August 2026 | Strong for that vault. Pieces published elsewhere are not counted `[?]` |
-| An audit of an earlier film review praised the voice. It missed a weakness, specific scenes and a reason for the score | Strong, but one review only |
+| The writing vault holds 34 how-to files (about 26,000 words). It is not where the reviews were written, so it says little about how many get finished | Strong for the guides |
+| Five complete film reviews by Panomete, collected in the writing vault, with more to come | Strong: they were written without this method |
+| Most experiences are never written down and are forgotten the day after | Medium: Panomete's description of his own habit |
+| An audit of the oldest of the five praised the voice. It missed a weakness, specific scenes and a reason for the score. Of the four later reviews, two name a clear weakness | Strong, but a small sample |
 | Interviewing will work as well for a review as it did for a game journal | **Assumption. This is the one that would sink the idea** |
 
-**What this suggests:** knowledge about writing is not what is missing. The missing part is getting the material out, and three of the audit's findings are things an interviewer can simply ask for.
+**What this suggests:** the hard part is before the writing: remembering, and choosing where to start. That is what the interview is for. Films are the easy case, because Panomete already finishes those alone, so a good film review proves the flow and the voice, but not yet that the real problem is solved. A draft that loses his voice is worse than no draft.
 
 ## 2. Hypothesis, success metric, kill criteria
 
 | Item | Value |
 |---|---|
-| We believe that | being interviewed first, then editing a draft, instead of starting from a blank page |
-| Will result in | more finished pieces that Panomete is willing to sign |
-| Success metric | Finished, signed reviews: **0 today** with this method → **3 by 2027-02-28** *(proposed)* |
+| We believe that | being asked questions soon after an experience, and answering in plain words |
+| Will result in | experiences that become finished pieces Panomete is willing to sign, instead of being forgotten |
+| Success metric | Finished, signed pieces: **0 today** with this method → **3**: one film, one travel, one food. Checkpoint 2027-02-28 |
 | Guardrail | No fact, scene or opinion in the final text that Panomete did not say or approve |
-| Kill criteria | After 3 interviews, fewer than 2 pieces are signed, **or** editing the draft feels like more work than writing it alone *(proposed)* |
+| Kill criteria | Agreed for version 1, checked once after the 3 pieces: fewer than 2 are signed, **or** the questions didn't help Panomete find what he wants to say |
 | Result (fill at the end) | |
+
+These criteria judge **version 1 of the method**, not a single interview or draft. Ghost Writer itself is a lifelong project with no end date: if version 1 fails, the method changes or pauses.
 
 If it stops, nothing is wasted: the good questions move into the existing `creative-writing` skill.
 
@@ -91,17 +97,19 @@ If it stops, nothing is wasted: the good questions move into the existing `creat
 | In scope (now) | Out of scope | Later |
 |---|---|---|
 | One skill that covers the four steps | An app, a website, a database, voice input | A harness |
-| One kind of piece: the film review | Every kind of writing at once | Games, gear, books, essays |
-| The review guide and template that already exist | A new writing guide | Learning the voice from Panomete's own edits |
+| Three kinds of piece: film, travel, food | Every kind of writing at once | Games, gear, daily writing, books, essays |
+| The review guide and templates that already exist | A new writing guide | Learning the voice from Panomete's own edits |
 | Panomete's own pieces | Posting anywhere automatically | Other users |
-| Short posts: Facebook, Letterboxd | Long pieces | Blog posts, then online fiction (the long-term goal) |
+| Short posts: Facebook first, then a shorter cut for Letterboxd | Long pieces | Blog posts, then online fiction (the long-term goal) |
 
 **Rules for the ghost**
 
 1. It never invents a scene, a quote or an opinion. No answer means a gap or another question.
 2. It keeps Panomete's own words where they are good, even the odd ones.
 3. Public facts (cast, year, running time) are looked up and shown as looked up.
-4. The game journal stays private. No names, jokes or text from it go into this public repository.
+4. No AI label on the post. If someone asks, the honest answer is yes, AI is used as a writing assistant.
+5. Interview answers are personal, so they are never saved in this public repository. They live in the private `panomete_write` vault. Only a signed piece may be published.
+6. The game journal stays private. No names, jokes or text from it go into this public repository.
 
 ## 7. Roadmap
 
@@ -110,13 +118,23 @@ A milestone opens only when the one before it is closed.
 | | Milestone | Done when |
 |---|---|---|
 | Before | **M0 · Game journal** | Done. It lives on as the `campaign-journal` skill |
-| **Now** | **M1 · One film review by hand** | One interview about one film, no new tool, ends in a piece Panomete signs, or we know why not |
-| Next | **M2 · The skill** | The questions that worked are written down as one skill, and it reaches 3 signed reviews |
-| Later | **M3 · Other kinds** | A second kind works by changing only the questions |
-| Later | **M4 · The harness** | Built only if a trigger below is met |
-| Later | **M5 · Online fiction** *(place in the order proposed)* | Gets its own brief first, see §13 |
+| **Now** | **M1 · Three pieces by hand** | One interview each for a film (Dune Part One), a trip and a meal. At least two end in a piece Panomete signs, or we know why not |
+| Next | **M2 · The skill** | The questions that worked are written down as one skill in `skills/`, with a pack each for film, travel and food. Dune Part Two and Part Three are written with it and signed |
+| Later | **M3 · More kinds** | A fourth kind works by changing only the pack: questions, template and checklist |
+| Later | **M4 · The plugin** | The skills install together as one package |
+| Later | **M5 · The harness** | The final goal: help with any kind of writing. Starts when a trigger below is met |
+| Later | **M6 · Online fiction** | Gets its own brief first, see §13 |
 
-**Triggers for the harness** *(proposed)*: the skill is in regular use, **and** at least one of these hurts: pieces get lost between steps, the same manual step is repeated every time, or the steps need different models or agents.
+**The knowledge base:** Panomete will create a separate repository for writing knowledge and keep it growing. It covers every kind of writing, and the film pack comes first. Because it is never finished, each M1 piece waits only for its own pack. There is no fixed order: whichever pack and experience are ready first goes first.
+
+| Where | What lives there |
+|---|---|
+| Knowledge repository (to be created) | What to know: guides, questions, templates and checklists, one pack for each kind of writing |
+| This repository, `skills/` | What to do: the flow, which loads a pack |
+
+The film, travel and food packs exist as first drafts (2026-12-29), for now in the private `panomete_write` vault under `packs/`. They move to the knowledge repository when it exists. No raw answers move with them.
+
+**Triggers for the harness:** the skill is in regular use, **and** at least one of these hurts: pieces get lost between steps, the same manual step is repeated every time, or the steps need different models or agents.
 
 ## 10. Does it already exist?
 
@@ -138,16 +156,30 @@ A milestone opens only when the one before it is closed.
 
 ## 11. Open questions
 
-| # | Question | Who | Blocks |
-|---|---|---|---|
-| Q1 | What matters more: finished pieces, or becoming a better writer? | Panomete | §1, §2, and how much the ghost may write |
-| Q2 | Partly answered: short posts on Facebook or Letterboxd. Which one for the first review? *(proposed: Facebook)* | Panomete | M1, tone and length |
-| Q3 | Are the target (3 by 2027-02-28) and the kill criteria right? | Panomete | §2 |
-| Q4 | Which film goes first? | Panomete | M1 |
-| Q5 | When a piece is public, do we say that AI helped? | Panomete | Before the first publication |
-| Q6 | Where does the skill live: this repository, `artificium`, or here with `artificium` loading it? | Panomete, with `main` | M2 |
-| Q7 | Keep the name, if this is ever published as a plugin? | Panomete | Only publishing |
-| Q8 | Check the draft with a score, or with a pass/fail checklist? *(proposed: checklist)* | Panomete | M1, step 5 of §13 |
+None right now.
+
+### Answered on 2026-12-28
+
+| # | Decision |
+|---|---|
+| Q1 | Finished pieces matter more. Better writing is a by-product |
+| Q2 | Facebook first, because it is closest to the Discord threads used today. Letterboxd gets a shorter version |
+| Q3 | Kill criteria agreed for version 1. The project is lifelong, and its final goal is a writing harness |
+| Q4 | The Dune trilogy, after the writing knowledge is ready |
+| Q5 | No AI label on posts. An honest answer to anyone who asks |
+| Q6 | Skills live in this repository under `skills/`, with a backup in `hermes_config_backup` and a row in the skill routing table. This repository is the original, the backup is a copy |
+| Q7 | The name stays. Growth path: skill, then plugin, then harness. At the plugin step, check the clash with the existing `/ghost-writer:` commands (§10) |
+| Q8 | A pass/fail checklist, one for each kind of writing |
+| Q9 | There are many reviews. Five are collected, and Panomete will gather more during the long holiday. They serve as voice samples |
+| Q10 | No limit to film: the knowledge base covers all writing and keeps growing. The film pack comes first |
+| Q11 | In order: Dune Part One, Part Two, Part Three |
+| Q12 | The revised flow in §13 is agreed as flow version 1 |
+| Q13 | The writing guides and templates move from the writing vault to the new knowledge repository. The vault was only a temporary place |
+| Q14 | No, that is only one example. The real problem is in §1: many experiences, no idea where to start, then forgotten |
+| Q15 | About 30 minutes for a film review. Taking longer with this tool is fine |
+| Q16 | Yes. The second kill criterion is now "the questions didn't help me find what I want to say" |
+| Q17 | Two more kinds instead of one small piece: travel and food. They join M1 |
+| Q18 | In the `panomete_write` Obsidian vault, for now. It is local and has no git remote. It must stay private |
 
 ## 13. Concept of operations
 
@@ -163,7 +195,7 @@ How a piece gets made. This is the full picture; M1 tests only part of it.
 6. It writes a draft from my answers. Then come typos, better wording and fewer repeats. A scorer gives a score, and other skills help to raise it.
 7. When the piece meets its criteria (a film review needs an opinion on story, production and so on) and the score is good enough, I decide. Minor problem: back to step 6. Critical problem: back to step 1.
 
-### Revised flow *(proposed)*
+### Flow version 1 (agreed 2026-12-28)
 
 | # | Step | Who | In M1? |
 |---|---|---|---|
@@ -175,16 +207,24 @@ How a piece gets made. This is the full picture; M1 tests only part of it.
 | 6 | Choose a picture, if the post needs one | Ghost suggests, Panomete picks | No |
 | 7 | Decide | Panomete | Yes |
 
-**A pack** holds what changes between kinds of writing: questions, template and "must cover" list. The flow stays the same, so a new kind means a new pack, not a new tool.
+**A pack** holds what changes between kinds of writing: questions, template and checklist (the "must cover" list). The flow stays the same, so a new kind means a new pack, not a new tool.
+
+**How step 1 works:** Panomete doesn't need to know what to write about.
+
+1. Tell it everything in any order, in plain words, the same day if possible.
+2. The ghost sorts it into two or three possible stories, using only what was said.
+3. Panomete picks one. The rest is kept for another day.
 
 **Step 7 has four ways out:** sign it · fix the wording (step 5) · something is missing, answer one or two more questions (step 3) · wrong angle, start again (step 1).
 
-### What changed, and why *(proposed)*
+**No limit on drafts.** Panomete decides when to stop a piece, for example because it isn't working or isn't his style. The answers are kept. (A limit of three drafts was suggested and declined.)
+
+### What changed from the first version, and why
 
 | Change | Reason |
 |---|---|
 | Other people's reviews are read only after the first answers | Their opinions would leak into ours. They may inspire a question, never a sentence |
-| A pass/fail checklist that quotes the text, instead of a score | An AI score is unreliable, and chasing it can polish the voice away |
+| A pass/fail checklist that quotes the text, instead of a score, one per kind of writing | An AI score is unreliable, and chasing it can polish the voice away |
 | "Must cover" is set before the interview, not at the end | The same list drives the questions and checks the draft |
 | Wording first, typos last | Rewording creates new typos |
 | The picture comes after the draft | It should fit the text. Own photos for travel; for films, official material with credit, after checking that it may be used |
@@ -200,3 +240,9 @@ It shares the interview, but it is a different product. A review must never inve
 |---|---|---|---|---|
 | 0.1 | 2026-12-28 | Draft | product-manager (Manager) | First draft from the idea, with a check of what exists |
 | 0.2 | 2026-12-28 | Draft | product-manager (Manager) | Added the workflow (§13), short posts first, online fiction as the long-term goal, Q8 |
+| 0.3 | 2026-12-28 | Draft | product-manager (Manager) | Q1 to Q8 answered. Dune trilogy, kill criteria for version 1, plugin milestone, film pack. New: Q9 to Q12 |
+| 0.4 | 2026-12-28 | Draft | product-manager (Manager) | Q9 to Q12 answered. Problem and evidence corrected after reading five finished reviews. Flow version 1 agreed. Separate knowledge repository. New: Q13 to Q15 |
+| 0.5 | 2026-12-28 | Draft | product-manager (Manager) | Q13 to Q15 answered. The problem is now in Panomete's own terms: not knowing where to start, then forgetting. Interview answers stay private. New: Q16 to Q18 |
+| 0.6 | 2026-12-28 | Draft | product-manager (Manager) | Q17 and Q18 answered. M1 is now three pieces: film, travel and food. Raw answers live in a private vault. Q16 is still open |
+| 0.7 | 2026-12-28 | Draft | product-manager (Manager) | Q16 answered: second kill criterion replaced. No limit on drafts, Panomete decides when to stop |
+| 1.0 | 2026-12-29 | Approved | Panomete | Approved, including the points that were marked as proposed. First drafts of the three packs written |

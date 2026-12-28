@@ -2,7 +2,7 @@
 
 A **writing assistant that interviews you first**. It asks, you answer, it writes a draft from your answers, and you edit until the piece is yours.
 
-> 🚧 **Status: idea stage (December 2026).** There is nothing to install or run yet. This repo holds the [product brief](docs/business/B1-Product-Brief.md) while the method is tested by hand, starting with film reviews.
+> 🚧 **Status: idea stage (December 2026).** There is nothing to install or run yet. This repo holds the [product brief](docs/business/B1-Product-Brief.md) while the method is tested by hand, starting with film, travel and food.
 
 ## Why
 
@@ -39,10 +39,12 @@ flowchart LR
 A milestone opens only when the one before it is closed.
 
 - [x] **M0 · Game journal:** where the idea started
-- [ ] **M1 · One film review by hand:** one interview, one film, no new tool ← *now*
+- [ ] **M1 · Three pieces by hand:** one film (Dune Part One), one trip, one meal, no new tool ← *now*
 - [ ] **M2 · The skill:** the questions that worked, written down as one reusable agent skill
-- [ ] **M3 · Other kinds of writing:** games, gear, books, essays
-- [ ] **M4 · The harness:** only if the skill proves useful and becomes painful to run by hand
+- [ ] **M3 · More kinds of writing:** games, gear, daily writing, books, essays
+- [ ] **M4 · The plugin:** the skills packaged to install together
+- [ ] **M5 · The harness:** the final goal, help with any kind of writing
+- [ ] **M6 · Online fiction:** the long-term dream, with its own brief
 
 ## Not planned for now
 
@@ -56,7 +58,7 @@ The interview → draft → review pattern isn't new. If you need something that
 - [ghostwriter-agents-ai](https://github.com/estruyf/ghostwriter-agents-ai): interviewer, writer and reviewer agents
 - [claude-ghost-writer](https://github.com/simonediroma/claude-ghost-writer): a Claude plugin for whole books. Not related to this repo, despite the name
 
-What this project tries differently: Thai first, and starting with film reviews. The full comparison is in [§10 of the brief](docs/business/B1-Product-Brief.md#10-does-it-already-exist).
+What this project tries differently: Thai first, and starting with film, travel and food. The full comparison is in [§10 of the brief](docs/business/B1-Product-Brief.md#10-does-it-already-exist).
 
 ## Documents
 
